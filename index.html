@@ -127,14 +127,14 @@
       />
       <div class="hero-scrim absolute inset-0"></div>
       <div class="relative mx-auto max-w-7xl px-4 pb-16 pt-20 sm:px-6 sm:pb-24 sm:pt-28 lg:px-8">
-        <div class="max-w-4xl">
+        <div class="max-w-5xl">
           <div class="mb-5 inline-flex flex-wrap items-center gap-2 rounded-full border border-red-500/40 bg-red-950/60 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.16em] text-red-200 backdrop-blur-sm">
             <span class="h-2 w-2 rounded-full bg-red-500 blast-pulse"></span>
             <span>Tuesday, 11 July 2006 &middot; 18:24–18:35 IST &middot; 20 Years Later</span>
           </div>
-          <h1 class="font-editorial text-3xl font-bold leading-[1.12] tracking-tight text-white sm:text-4xl lg:text-[3rem]">
-            7 Blasts. 11 Minutes. 2006.<br />
-            <span class="text-red-500">Quiet by Resilience. Not by Forgetfulness.</span>
+          <h1 class="font-editorial text-3xl font-bold leading-[1.22] tracking-tight text-white sm:text-4xl lg:text-[3rem]">
+            <span class="block">7 Blasts. 11 Minutes. 2006.</span>
+            <span class="mt-3 block text-red-500 sm:mt-4 sm:text-[2.6rem] lg:text-[2.75rem]">Quiet by Resilience. Not by Forgetfulness.</span>
           </h1>
           <p class="mt-3 font-editorial text-lg italic text-amber-200/90 sm:text-xl">
             Two investigations. One city that stayed silent to survive—and still knows which story holds up.
@@ -149,7 +149,7 @@
             </a>
             <a href="#investigations" class="inline-flex items-center gap-2 rounded-lg border border-slate-600 bg-dossier-surface/80 px-5 py-3 text-sm font-semibold text-slate-100 backdrop-blur-sm transition hover:border-slate-400 hover:bg-dossier-elevated">
               <i data-lucide="scale" class="h-4 w-4"></i>
-              Read the Rebuttal
+              Compare the Record
             </a>
             <a href="https://youtube.com/playlist?list=PLJ_tH7mDBL18&si=BPtKPsjXvcLL2Xdp" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-lg border border-amber-500/40 bg-amber-950/40 px-5 py-3 text-sm font-semibold text-amber-200 transition hover:bg-amber-900/50">
               <i data-lucide="play-circle" class="h-4 w-4"></i>
@@ -312,14 +312,14 @@
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
           <div class="max-w-2xl">
-            <div class="text-xs font-semibold uppercase tracking-[0.16em] text-red-400">Point-by-Point Fact Check &middot; ATS vs. Court &amp; IM Record</div>
-            <h2 class="mt-2 font-editorial text-3xl font-bold text-white sm:text-4xl">Rebuttal to K.P. Raghuvanshi’s ATS Case</h2>
+            <div class="text-xs font-semibold uppercase tracking-[0.16em] text-red-400">The Core Investigative Contradiction</div>
+            <h2 class="mt-2 font-editorial text-3xl font-bold text-white sm:text-4xl">Two Agencies. Two Bomb Factories.</h2>
             <p class="mt-2 text-sm text-slate-300">
-              Within months of July 11, 2006, Maharashtra ATS chief K.P. Raghuvanshi declared the case solved and charged 13 men under MCOCA. Below is a point-by-point rebuttal comparing each core ATS claim against the 2008 Indian Mujahideen disclosures, RTI findings, and the <strong class="text-white">July 21, 2025 Bombay High Court acquittal</strong>.
+              Within months of July 11, 2006, the Maharashtra ATS under K.P. Raghuvanshi claimed the case was cracked. Two years later, after the 2008 Batla House encounter, Mumbai’s Crime Branch arrested Indian Mujahideen operatives pointing to an entirely different network and bomb-making flat.
             </p>
           </div>
           <div class="flex flex-wrap gap-2" id="theoryTabs">
-            <button data-tab="both" type="button" class="tab-active rounded-lg border border-dossier-border px-3.5 py-2 text-xs font-semibold uppercase tracking-wider transition">Claim vs. Rebuttal</button>
+            <button data-tab="both" type="button" class="tab-active rounded-lg border border-dossier-border px-3.5 py-2 text-xs font-semibold uppercase tracking-wider transition">Side-by-Side</button>
             <button data-tab="ats" type="button" class="rounded-lg border border-dossier-border bg-dossier-surface px-3.5 py-2 text-xs font-semibold uppercase tracking-wider text-slate-300 transition hover:text-white">ATS Claims (2006)</button>
             <button data-tab="im" type="button" class="rounded-lg border border-dossier-border bg-dossier-surface px-3.5 py-2 text-xs font-semibold uppercase tracking-wider text-slate-300 transition hover:text-white">IM / Court Record</button>
           </div>
@@ -1308,56 +1308,7 @@
       const panel = document.getElementById('theoryPanel');
       if (mode === 'ats') panel.innerHTML = atsCard;
       else if (mode === 'im') panel.innerHTML = imCard;
-      else panel.innerHTML = `
-        <div class="space-y-3">
-          ${[
-            {
-              topic: 'Bomb-Making Flat',
-              claim: 'Bombs were assembled at Mohammed Ali’s home in Govandi.',
-              rebuttal: 'Sadiq Sheikh’s 2008 testimony placed bomb assembly in a rented flat in Deccan Co-operative Society, Sewri—directly contradicting Govandi.'
-            },
-            {
-              topic: 'Perpetrator Network',
-              claim: '13 SIMI activists harbouring Pakistani LeT operatives planted the 7 bombs.',
-              rebuttal: '2008 Batla House encounter & Mumbai Crime Branch arrests uncovered the Indian Mujahideen Azamgarh module (Atif Amin, Sadiq Sheikh, Bada Sajid, Dr. Shahnawaz, Abu Rashid), later echoed by Yasin Bhatkal (2013).'
-            },
-            {
-              topic: 'Confessions Under MCOCA',
-              claim: '11 accused voluntarily confessed to the conspiracy and execution.',
-              rebuttal: 'Zero confessions for 2 months → MCOCA invoked → 11 confessed in 4–5 days → all retracted. Bombay HC (Jul 2025) threw them out as coerced & mechanically identical; Sajid Ansari had 11 fresh injury marks.'
-            },
-            {
-              topic: 'RDX Recovery & Forensics',
-              claim: '500 g RDX seized from Kamal Ansari’s Bihar house & circuit boards proved the plot.',
-              rebuttal: 'Kala Chowki Police Station RTI proved the seal sent to ATS was issued 15–30 days BEFORE July 11, 2006. Bombay HC ruled the state failed to even establish what type of bombs were used.'
-            },
-            {
-              topic: 'Eyewitnesses & Alibis',
-              claim: 'Commuters identified accused at stations; no counter-proof mattered.',
-              rebuttal: 'One witness had alleged ₹6L ties to Arun Gawli; an ENT Hospital RTI dismantled another’s Churchgate claim. Suppressed CDRs placed Ehtesham Siddiqui in Mira Road; Dr. Tanveer had hospital biometric logs.'
-            },
-            {
-              topic: 'Post-Verdict Claim (2025)',
-              claim: 'Former ATS chief K.P. Raghuvanshi insisted the agency built a strong case.',
-              rebuttal: 'On 21 July 2025, a 671-page Bombay High Court judgment acquitted all 12 convicts—declaring the prosecution “utterly failed” to prove guilt beyond reasonable doubt.'
-            }
-          ].map(row => `
-            <div class="grid overflow-hidden rounded-xl border border-dossier-border bg-dossier-surface md:grid-cols-12">
-              <div class="border-b border-dossier-border bg-dossier-elevated/70 px-4 py-3 md:col-span-2 md:border-b-0 md:border-r flex items-center">
-                <span class="text-xs font-bold uppercase tracking-wider text-slate-200">${row.topic}</span>
-              </div>
-              <div class="border-b border-dossier-border px-4 py-3.5 md:col-span-5 md:border-b-0 md:border-r">
-                <div class="text-[10px] font-semibold uppercase tracking-wider text-sky-400">ATS Claim (Raghuvanshi)</div>
-                <p class="mt-1 text-xs leading-relaxed text-slate-300">${row.claim}</p>
-              </div>
-              <div class="bg-red-950/15 px-4 py-3.5 md:col-span-5">
-                <div class="text-[10px] font-semibold uppercase tracking-wider text-red-400">Rebuttal (Evidence &amp; Court Record)</div>
-                <p class="mt-1 text-xs leading-relaxed text-slate-100">${row.rebuttal}</p>
-              </div>
-            </div>
-          `).join('')}
-        </div>
-      `;
+      else panel.innerHTML = `<div class="grid gap-6 lg:grid-cols-2">${atsCard}${imCard}</div>`;
     }
 
     // ---------- Key Figures Grid ----------
